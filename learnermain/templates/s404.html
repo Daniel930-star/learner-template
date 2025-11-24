@@ -1,3 +1,7 @@
+{% extends 'base.html' %}
+
+{% block title %}s404{% endblock %}
+
 <!-- <!DOCTYPE html>
 <html lang="en">
 
@@ -34,7 +38,7 @@
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
 <!-- </head> -->
-
+{% block content %}
 <body class="page-404">
 
   <header id="header" class="header d-flex align-items-center sticky-top">
@@ -241,5 +245,6 @@
   <!-- <script src="assets/js/main.js"></script> -->
 
 </body>
-
-</html>
+{% endblock %}
+<!-- 
+</html> -->
